@@ -18,5 +18,5 @@ My partners had codes in matlab; the data was transferred to matlab and parsed i
 
 
 #Example Snapshot
-(![Example Snapshot](example_snapshot.png))
+![Example Snapshot](https://goo.gl/photos/wD8HUKVjjcSwdD4QA)
 
