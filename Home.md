@@ -18,6 +18,5 @@ My partners had codes in matlab; the data was transferred to matlab and parsed i
 
 
 #Example Snapshot
-
-![alt Image(based on relative brightness) ](example_snapshot.png)
+(![Example Snapshot](example_snapshot.png))
 
